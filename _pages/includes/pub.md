@@ -4,11 +4,11 @@
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">MICCAI Doctoral Consortium 2025</div><div align="center"><img src='images/micca25_thesis.png' alt="sym" width="100%"></div></div></div>
 <div class='paper-box-text' markdown="1">
 
-**[Towards AI-guided Cardiovascular Ultrasonography with Large-scale Implicit Structural Learning](https://drive.google.com/file/d/1TIGpp735KtwBL4coieHFdGGkqbq6wTcb/view?usp=sharing)**  \\
+**[Towards AI-guided Cardiovascular Ultrasonography with Large-scale Implicit Structural Learning](https://link.springer.com/chapter/10.1007/978-3-032-25244-9_5)**  \\
 **Haojun Jiang**, Gao Huang \\
 _**MICCAI Doctoral Consortium 2025 (<span style="color:red">Long Oral & Best Thesis First Runner-Up Award</span>)**_
 
-[[Paper](https://drive.google.com/file/d/1TIGpp735KtwBL4coieHFdGGkqbq6wTcb/view?usp=sharing)][[Brief Intro Video](https://drive.google.com/file/d/15azg9NDJsGw8__15pgdd8eD0WSxsRJz3/view?usp=sharing)][[Poster](https://drive.google.com/file/d/1s6SCthU5roCoVnWnm7AFCjz-4AqOdQ9Z/view?usp=sharing)][[Official Announcement](https://miccai.org/index.php/publications/newsletters/december-winter-2025/miccai-student-board-update/#:~:text=First%20Runner%2DUp,Tsinghua%20University%2C%20China)] <strong><span class='show_paper_citations' data='ULmStp8AAAAJ:BqipwSGYUEgC'></span></strong>
+[[Paper](https://link.springer.com/chapter/10.1007/978-3-032-25244-9_5)][[Brief Intro Video](https://drive.google.com/file/d/15azg9NDJsGw8__15pgdd8eD0WSxsRJz3/view?usp=sharing)][[Poster](https://drive.google.com/file/d/1s6SCthU5roCoVnWnm7AFCjz-4AqOdQ9Z/view?usp=sharing)][[Official Announcement](https://miccai.org/index.php/publications/newsletters/december-winter-2025/miccai-student-board-update/#:~:text=First%20Runner%2DUp,Tsinghua%20University%2C%20China)] <strong><span class='show_paper_citations' data='ULmStp8AAAAJ:BqipwSGYUEgC'></span></strong>
 
 - This is a brief version of my Ph.D. Thesis.
 - **Academic Impact**: Our work is revices First Runner-Up Award on MICCAI 2025, competing against outstanding Ph.D. from top universities such as Johns Hopkins University and Stanford University. This recognition reflects the impactful work we’re doing in Robotic Ultrasonography.

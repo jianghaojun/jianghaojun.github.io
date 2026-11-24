@@ -1,6 +1,6 @@
 # 🌱 Academic Services 
 - **Conference Reviewer**: CVPR, ICCV, ECCV, MICCAI  
-- **Journal Reviewer**: Nature Communications, IEEE Transactions on Robotics, npj Digital Medicine, Medical Image Analysis, Scientific Data, Scientific Reports   
+- **Journal Reviewer**: Nature Communications, IEEE Transactions on Robotics, npj Digital Medicine, IEEE Transactions on Medical Imaging, Medical Image Analysis, Scientific Data, Scientific Reports   
 - **Workshop Organizer**: PC Member of 1st MICCAI Workshop on Human-AI Collaboration
 
 # 💬 Invited Talks

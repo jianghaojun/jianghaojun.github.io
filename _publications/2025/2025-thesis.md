@@ -13,5 +13,5 @@ authors:
   - Haojun Jiang
   - Gao Huang
 links:
-  Paper: https://drive.google.com/file/d/1TIGpp735KtwBL4coieHFdGGkqbq6wTcb/view?usp=sharing
+  Paper: https://link.springer.com/chapter/10.1007/978-3-032-25244-9_5
 ---
