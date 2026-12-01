@@ -12,6 +12,8 @@ navbar_title: Home
 
         {% include widgets/profile_card_bio_only.html %}
 
+        {% include widgets/recruiting_card.html %}
+
         {% if site.data.display.homepage.show_news %}
         {% assign count_news = site.news | size %}
         {% if count_news > 0 %}
