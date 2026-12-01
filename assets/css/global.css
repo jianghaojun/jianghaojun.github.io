@@ -249,3 +249,5 @@ div.lazy {
     box-sizing: border-box;
     font-size: 12px;
 }
+
+.text-profile-bio p:last-child { margin-bottom: 0; }
