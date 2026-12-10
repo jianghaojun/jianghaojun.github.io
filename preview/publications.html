@@ -97,7 +97,7 @@
 
       publications.filter(item => item.year === year).forEach((item, index, items) => {
         const article = document.createElement("article");
-        article.className = `publication-entry row no-gutters ${index < items.length - 1 ? "border-bottom" : ""}`;
+        article.className = `publication-entry row no-gutters align-items-center ${index < items.length - 1 ? "border-bottom" : ""}`;
         const visual = item.cover
           ? `<div class="col-md-3 p-3"><img src="${item.cover}" alt="" class="publication-cover rounded-sm"></div>`
           : `<div class="col-md-3 p-3 d-none d-md-block"><div class="rounded-sm h-100 d-flex align-items-center justify-content-center text-white" style="min-height:88px;background:linear-gradient(135deg,#102a43,#155eef)"><i class="fas fa-file-lines fa-2x"></i></div></div>`;
