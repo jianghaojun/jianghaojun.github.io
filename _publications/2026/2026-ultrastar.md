@@ -1,8 +1,7 @@
 ---
 title: "UltraStar: Semantic-Aware Star Graph Modeling for Echocardiography Navigation"
 date: 2026-03-01
-selected: true
-selected_order: 5
+selected: false
 dagger_note: "mentored this work"
 pub: "Medical Image Computing and Computer Assisted Intervention (MICCAI)"
 pub_date: "2026"

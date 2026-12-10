@@ -1,9 +1,11 @@
 ---
 title: "EchoACE: Action-Centric Embodied Echocardiography Foundation Model"
 date: 2026-11-28
-selected: false
+selected: true
+selected_order: 4
 dagger_note: "mentored this work"
 pub: "Under Review"
+pub_date: "2026"
 cover: /assets/images/covers/echoace.png
 authors:
   - Teng Wang*

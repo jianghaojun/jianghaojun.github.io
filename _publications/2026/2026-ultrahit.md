@@ -2,7 +2,7 @@
 title: "UltraHiT: A Hierarchical Transformer Architecture for Generalizable Internal Carotid Artery Robotic Ultrasonography"
 date: 2026-05-01
 selected: true
-selected_order: 4
+selected_order: 5
 dagger_note: "mentored this work"
 pub: "IEEE International Conference on Robotics and Automation (ICRA)"
 pub_date: "2026"
