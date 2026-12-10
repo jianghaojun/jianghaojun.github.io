@@ -24,7 +24,7 @@ short_bio: >-
 
   <p>I am currently a postdoctoral researcher at <a href="https://www.jhu.edu/" target="_blank">Johns Hopkins University</a>, working with <a href="https://engineering.jhu.edu/faculty/mathias-unberath/" target="_blank">Prof. Mathias Unberath</a> and <a href="https://engineering.jhu.edu/faculty/axel-krieger/" target="_blank">Prof. Axel Krieger</a>.</p>
 
-  <p>Previously, I completed my Ph.D. at <a href="https://www.leaplab.ai/" target="_blank">LEAPLab</a> in the <a href="https://www.au.tsinghua.edu.cn/en/" target="_blank">Department of Automation</a> at <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a>, under the supervision of <a href="https://gaohuang-net.github.io/" target="_blank">Prof. Gao Huang</a>, and was named a Beijing Outstanding Graduate and a Tsinghua Outstanding Graduate. At Tsinghua, I led research on autonomous robotic ultrasonography. Our carotid ultrasound robot <a href="https://www.nature.com/articles/s41467-025-62865-w" target="_blank">UltraBot</a> appeared in <em>Nature Communications</em> and was highlighted by the Chief Editor of <em>Nature Biomedical Engineering</em>. My Ph.D. thesis received the MICCAI Best Ph.D. Thesis First Runner-Up Award and the Tsinghua Excellent Doctoral Dissertation Award. Before that, I received my B.Eng. degree in Automation at <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a>.</p>
+  <p>Previously, I completed my Ph.D. at <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a> (<a href="https://www.leaplab.ai/" target="_blank">LEAPLab</a>), under the supervision of <a href="https://gaohuang-net.github.io/" target="_blank">Prof. Gao Huang</a>, and was named a Beijing Outstanding Graduate and a Tsinghua Outstanding Graduate. At Tsinghua, I led research on autonomous robotic ultrasonography. Our carotid ultrasound robot <a href="https://www.nature.com/articles/s41467-025-62865-w" target="_blank">UltraBot</a> appeared in <em>Nature Communications</em> and was highlighted by the Chief Editor of <em>Nature Biomedical Engineering</em>. My Ph.D. thesis received the MICCAI Best Ph.D. Thesis First Runner-Up Award and the Tsinghua Excellent Doctoral Dissertation Award. Before that, I received my B.Eng. degree in Automation at <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a>.</p>
 
 
 
@@ -35,12 +35,12 @@ portrait_url: /assets/images/photos/jhj_photo.jpg
 education:
 - name: Tsinghua University
   logo: /assets/images/badges/THU.jpg
-  position: Ph.D., Department of Automation
+  position: Ph.D.
   advisor: Advised by Prof. Gao Huang
   date: Aug. 2020 - Jun. 2026
 - name: Tsinghua University
   logo: /assets/images/badges/THU.jpg
-  position: B.Eng., Department of Automation
+  position: B.Eng.
   date: Jul. 2015 - Jun. 2020
 
 
