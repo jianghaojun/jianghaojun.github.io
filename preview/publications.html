@@ -104,7 +104,7 @@
         const authorLine = item.authors.map(author => author.replace("Haojun Jiang", "<strong>Haojun Jiang</strong>")).join(", ");
         const authorNote = item.authorNote ? ` <mark>(${item.authorNote})</mark>` : "";
         const codeLink = item.code ? ` <a class="small" href="${item.code}" target="_blank" rel="noopener">[Code]</a>` : "";
-        article.innerHTML = `${visual}<div class="col-md-9 p-3 pl-md-0"><h2 class="h5 font-weight-normal mb-1">${item.title}</h2><p class="small mb-2">${authorLine}${authorNote}</p><p class="small text-muted mb-2"><em>${item.venue}</em></p><a class="small" href="${item.url}" target="_blank" rel="noopener">[Paper / Project]</a>${codeLink}</div>`;
+        article.innerHTML = `<div class="col-12 p-3"><h2 class="h5 font-weight-normal mb-1">${item.title}</h2><p class="small mb-2">${authorLine}${authorNote}</p><p class="small text-muted mb-2"><em>${item.venue}</em></p><a class="small" href="${item.url}" target="_blank" rel="noopener">[Paper / Project]</a>${codeLink}</div>`;
         list.appendChild(article);
       });
       groups.appendChild(list);
