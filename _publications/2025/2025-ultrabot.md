@@ -4,7 +4,7 @@ date: 2025-12-06
 selected: true
 selected_order: 1
 dagger_note: "project lead"
-pub: "Nature Communications"
+pub: '<strong>Nature Communications</strong>'
 pub_date: "2025"
 pub_last: '<span class="badge badge-pill badge-publication badge-info">IF = 18.1</span> <span class="badge badge-pill badge-publication badge-danger">Nature Biomedical Engineering Chief Editor Highlight</span>'
 abstract: >-

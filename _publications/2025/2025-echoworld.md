@@ -1,6 +1,6 @@
 ---
 title: "EchoWorld: Learning Motion-Aware World Models for Echocardiography Probe Guidance"
-date: 2025-12-02
+date: 2025-12-01
 selected: false
 pub: "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
 pub_date: "2025"

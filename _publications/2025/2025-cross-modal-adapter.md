@@ -1,6 +1,6 @@
 ---
 title: "Cross-modal Adapter for Vision–Language Retrieval"
-date: 2025-12-03
+date: 2025-12-02
 selected: false
 pub: "Pattern Recognition"
 pub_date: "2025"

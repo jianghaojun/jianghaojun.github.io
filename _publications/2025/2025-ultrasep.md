@@ -1,6 +1,6 @@
 ---
 title: "UltraSeP: Sequence-aware Pre-training for Echocardiography Probe Guidance"
-date: 2025-12-04
+date: 2025-12-03
 selected: true
 selected_order: 3
 pub: "Pattern Recognition"

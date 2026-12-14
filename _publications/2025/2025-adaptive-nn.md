@@ -1,8 +1,8 @@
 ---
 title: "Emulating Human-like Adaptive Vision for Efficient and Flexible Machine Visual Perception"
-date: 2025-12-01
+date: 2025-12-04
 selected: false
-pub: "Nature Machine Intelligence"
+pub: '<strong>Nature Machine Intelligence</strong>'
 pub_date: "2025"
 cover: /assets/images/covers/adaptive-nn.png
 authors:
