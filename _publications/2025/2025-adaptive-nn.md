@@ -1,6 +1,6 @@
 ---
 title: "Emulating Human-like Adaptive Vision for Efficient and Flexible Machine Visual Perception"
-date: 2025-09-01
+date: 2025-12-01
 selected: false
 pub: "Nature Machine Intelligence"
 pub_date: "2025"

@@ -1,6 +1,6 @@
 ---
 title: "CondenseNet V2: Sparse Feature Reactivation for Deep Networks"
-date: 2021-06-01
+date: 2021-12-03
 selected: false
 pub: "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
 pub_date: "2021"

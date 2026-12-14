@@ -1,6 +1,6 @@
 ---
 title: "Glance and Focus Networks for Dynamic Visual Recognition"
-date: 2022-01-20
+date: 2022-12-02
 selected: false
 pub: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)"
 pub_date: "2022"

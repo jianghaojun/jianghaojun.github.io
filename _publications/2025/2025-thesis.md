@@ -1,6 +1,6 @@
 ---
 title: "Towards AI-guided Cardiovascular Ultrasonography with Large-scale Implicit Structural Learning"
-date: 2025-09-25
+date: 2025-12-05
 selected: true
 selected_order: 2
 pub: "MICCAI Doctoral Consortium"

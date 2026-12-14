@@ -1,6 +1,6 @@
 ---
 title: "UltraBot: Towards Expert-level Autonomous Carotid Ultrasonography with Large-scale Learning-based Robotic System"
-date: 2025-08-01
+date: 2025-12-06
 selected: true
 selected_order: 1
 dagger_note: "project lead"

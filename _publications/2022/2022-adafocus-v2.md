@@ -1,6 +1,6 @@
 ---
 title: "AdaFocus V2: End-to-End Training of Spatial Dynamic Networks for Video Recognition"
-date: 2022-06-01
+date: 2022-12-01
 selected: false
 pub: "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
 pub_date: "2022"

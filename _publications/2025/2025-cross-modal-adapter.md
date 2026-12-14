@@ -1,9 +1,10 @@
 ---
 title: "Cross-modal Adapter for Vision–Language Retrieval"
-date: 2025-01-15
+date: 2025-12-03
 selected: false
 pub: "Pattern Recognition"
 pub_date: "2025"
+pub_last: '<span class="badge badge-pill badge-publication badge-info">IF = 9.1</span>'
 abstract: >-
   An adapter architecture designed to promote cross-modal information fusion for vision-language retrieval.
 cover: /assets/images/covers/cross-modal-adapter.png

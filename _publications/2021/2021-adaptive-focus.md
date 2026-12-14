@@ -1,6 +1,6 @@
 ---
 title: "Adaptive Focus for Efficient Video Recognition"
-date: 2021-10-01
+date: 2021-12-02
 selected: false
 pub: "IEEE International Conference on Computer Vision (ICCV)"
 pub_date: "2021"

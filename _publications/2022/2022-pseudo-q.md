@@ -1,6 +1,6 @@
 ---
 title: "Pseudo-Q: Generating Pseudo Language Queries for Visual Grounding"
-date: 2022-06-01
+date: 2022-12-03
 selected: false
 pub: "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
 pub_date: "2022"

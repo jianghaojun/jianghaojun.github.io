@@ -1,6 +1,6 @@
 ---
 title: "Spatially Adaptive Feature Refinement for Efficient Inference"
-date: 2021-01-01
+date: 2021-12-01
 selected: false
 pub: "IEEE Transactions on Image Processing (TIP)"
 pub_date: "2021"

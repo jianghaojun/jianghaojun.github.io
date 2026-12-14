@@ -251,3 +251,8 @@ div.lazy {
 }
 
 .text-profile-bio p:last-child { margin-bottom: 0; }
+
+.publication-title {
+    font-size: 1.05rem;
+    line-height: 1.35;
+}
