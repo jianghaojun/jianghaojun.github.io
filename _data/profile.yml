@@ -5,7 +5,8 @@ navbar_name: "Haojun Jiang"
 positions:
 - name: AI for Healthcare & Robotics
   logo: /assets/images/badges/THU.jpg
-- name: Postdoc @ JHU
+- name: 'Postdoc @ <span style="white-space: nowrap;">Johns Hopkins University</span>'
+- name: 'Ph.D. and B.Eng. @ <span style="white-space: nowrap;">Tsinghua University</span>'
 
 
 email: "jianghaojun2015@gmail.com"
@@ -22,7 +23,7 @@ short_bio_text_justify: true
 short_bio: >-
   <p>I work on AI for healthcare and robotics, with a particular focus on autonomous medical robots.</p>
 
-  <p>I am currently a postdoctoral researcher at <a href="https://www.jhu.edu/" target="_blank">Johns Hopkins University</a>, co-advised by <a href="https://engineering.jhu.edu/faculty/axel-krieger/" target="_blank">Prof. Axel Krieger</a> (<a href="https://imerse.lcsr.jhu.edu/" target="_blank">IMERSE Lab</a>) and <a href="https://engineering.jhu.edu/faculty/mathias-unberath/" target="_blank">Prof. Mathias Unberath</a> (<a href="https://www.arcade.cs.jhu.edu/" target="_blank">ARCADE Lab</a>).</p>
+  <p>I am currently a postdoctoral researcher at <a href="https://www.jhu.edu/" target="_blank">Johns Hopkins University</a>, co-advised by <a href="https://engineering.jhu.edu/faculty/axel-krieger/" target="_blank">Prof. Axel Krieger</a> (<a href="https://imerse.lcsr.jhu.edu/" target="_blank">IMERSE Lab</a>) and <a href="https://engineering.jhu.edu/faculty/mathias-unberath/" target="_blank">Prof. Mathias Unberath</a> (<a href="https://www.arcade.cs.jhu.edu/" target="_blank">ARCADE Lab</a>). I also serve as an Area Chair for CVPR 2027.</p>
 
   <p>Previously, I completed my Ph.D. at <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a> (<a href="https://www.leaplab.ai/" target="_blank">LEAPLab</a>), under the supervision of <a href="https://gaohuang-net.github.io/" target="_blank">Prof. Gao Huang</a>, and was named a Beijing Outstanding Graduate and a Tsinghua Outstanding Graduate. At Tsinghua, I led research on autonomous robotic ultrasonography. Our carotid ultrasound robot <a href="https://www.nature.com/articles/s41467-025-62865-w" target="_blank">UltraBot</a> appeared in <em>Nature Communications</em> and was highlighted by the Chief Editor of <em>Nature Biomedical Engineering</em>. My Ph.D. thesis received the MICCAI Best Ph.D. Thesis First Runner-Up Award and the Tsinghua Excellent Doctoral Dissertation Award. Before that, I received my B.Eng. degree in Automation at <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a>.</p>
 
