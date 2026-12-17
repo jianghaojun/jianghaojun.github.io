@@ -17,7 +17,7 @@ navbar_title: Home
         {% if site.data.display.homepage.show_news %}
         {% assign count_news = site.news | size %}
         {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=8 visible=8 %}
+        {% include widgets/news_card.html limit=count_news visible=8 %}
         {% endif %}
         {% endif %}
 
